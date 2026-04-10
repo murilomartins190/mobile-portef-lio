@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Profissional | Murilo Martins & Jessica Pereira</title>
+    <meta name="description" content="Portfólio profissional de Murilo Martins e Jessica Pereira com projetos em desenvolvimento web e mobile.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="loader" aria-hidden="true">
+        <div class="loader-spinner"></div>
+        <span class="loader-text">Carregando portfólio...</span>
+    </div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#inicio" class="nav-logo">
+                <i class="fas fa-laptop-code"></i>
+                <span>Portfólio da Dupla</span>
+            </a>
+
+            <ul class="nav-menu" id="menu-principal">
+                <li><a href="#inicio" class="nav-link active">Início</a></li>
+                <li><a href="#perfis" class="nav-link">Perfis</a></li>
+                <li><a href="#conhecimentos" class="nav-link">Conhecimentos</a></li>
+                <li><a href="#projetos" class="nav-link">Projetos</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" type="button" aria-label="Alternar tema">
+                    <i class="fas fa-moon"></i>
+                    <span>Modo escuro</span>
+                </button>
+                <button class="hamburger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="inicio" class="hero section">
+            <div class="hero-bg"></div>
+            <div class="container hero-shell">
+                <div class="hero-content reveal visible">
+                    <div class="hero-badge">
+                        <i class="fas fa-award"></i>
+                        <span>Portfólio acadêmico com apresentação profissional</span>
+                    </div>
+
+                    <p class="hero-eyebrow">Murilo Martins & Jessica Pereira</p>
+                    <h1 class="hero-title">Desenvolvimento web e mobile.</h1>
+                    <p class="hero-subtitle" data-text="Portfólio desenvolvido para apresentar a dupla, seus projetos e suas competências técnicas de forma clara, responsiva e pronta para entrega, reunindo aplicações publicadas, visual profissional e foco em qualidade.">Portfólio desenvolvido para apresentar a dupla, seus projetos e suas competências técnicas de forma clara, responsiva e pronta para entrega, reunindo aplicações publicadas, visual profissional e foco em qualidade.</p>
+
+                    <div class="hero-cta-group">
+                        <a href="#projetos" class="btn-primary hero-btn"><i class="fas fa-layer-group"></i> Ver projetos</a>
+                        <a href="#perfis" class="btn-secondary hero-btn"><i class="fas fa-user-group"></i> Conhecer a dupla</a>
+                    </div>
+
+                    <div class="hero-cards-grid">
+                        <article class="hero-info-card">
+                            <i class="fas fa-mobile-screen-button"></i>
+                            <h3>Projetos práticos</h3>
+                            <p>Aplicações desenvolvidas com foco em funcionamento, boa estrutura e apresentação visual bem organizada.</p>
+                        </article>
+                        <article class="hero-info-card">
+                            <i class="fas fa-code"></i>
+                            <h3>Múltiplas linguagens</h3>
+                            <p>Atuação com HTML, CSS, JavaScript, React Native, Expo, PHP, C#, SQL, Git e GitHub.</p>
+                        </article>
+                        <article class="hero-info-card">
+                            <i class="fas fa-display"></i>
+                            <h3>Visual responsivo</h3>
+                            <p>Layout adaptado para celular, tablet e computador, com modo escuro e navegação fluida.</p>
+                        </article>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="4">0</span>
+                            <span class="stat-label">Projetos publicados</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="2">0</span>
+                            <span class="stat-label">Perfis profissionais</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="10">0</span>
+                            <span class="stat-label">Tecnologias em destaque</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="perfis" class="section equipe">
+            <div class="container">
+                <div class="section-header centered reveal">
+                    <h2 class="section-title">Perfis profissionais</h2>
+                    <p class="section-subtitle">Apresentação dos integrantes com área de atuação, conhecimentos, diferenciais e canais para contato profissional.</p>
+                </div>
+
+                <div class="dupla-grid">
+                    <article class="profile-card reveal">
+                        <div class="profile-top">
+                           <div class="profile-photo profile-photo-murilo" aria-label="Foto de perfil de Murilo Martins">
+                             <img src="eu.jpeg" alt="MM">
+                             <div class="profile-online"></div>
+                            </div>
+                            <div>
+                                <h3>Murilo Martins</h3>
+                                <p class="profile-role">Desenvolvedor Full-stack e Mobile</p>
+                            </div>
+                        </div>
+
+                        <p class="profile-text">Profissional com foco em desenvolvimento de interfaces, estruturação de aplicações, organização visual do projeto e construção de soluções que conectam front-end, lógica e experiência do usuário com boa apresentação final.</p>
+
+                        <div class="profile-skills">
+                            <span class="skill-tag">HTML</span>
+                            <span class="skill-tag">CSS</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">React Native</span>
+                            <span class="skill-tag">Expo</span>
+                            <span class="skill-tag">PHP</span>
+                            <span class="skill-tag">C#</span>
+                            <span class="skill-tag">SQL</span>
+                        </div>
+
+                        <div class="profile-extra">
+                            <strong>Destaque:</strong> integração entre estrutura, visual, lógica e responsividade em projetos acadêmicos e práticos.
+                        </div>
+
+                        <div class="profile-socials">
+                            <a href="#" class="social-btn" aria-label="LinkedIn de Murilo Martins" title="Adicionar o LinkedIn real de Murilo"><i class="fab fa-linkedin-in"></i><span>LinkedIn</span></a>
+                            <a href="https://github.com/murilomartins190" class="social-btn" aria-label="GitHub de Murilo Martins" title="Adicionar o GitHub real de Murilo"><i class="fab fa-github"></i><span>GitHub</span></a>
+                            <a href="mailto:mmartinspc4@gmail.com" class="social-btn" aria-label="E-mail de Murilo Martins" title="Adicionar o e-mail real de Murilo"><i class="fas fa-envelope"></i><span>E-mail</span></a>
+                        </div>
+                    </article>
+
+                    <article class="profile-card reveal">
+                        <div class="profile-top">
+                            <div class="profile-photo profile-photo-jessica" aria-label="Foto de perfil de Jessica Pereira">
+                                <img src="jess.jpeg" alt="JP">
+                                <div class="profile-online"></div>
+                            </div>
+                            <div>
+                                <h3>Jessica Pereira</h3>
+                                <p class="profile-role">Desenvolvedora Front-end</p>
+                            </div>
+                        </div>
+
+                        <p class="profile-text">Profissional voltada para criação de interfaces, organização de conteúdo visual, construção de telas intuitivas e desenvolvimento de projetos com foco em clareza, estética, usabilidade e apresentação profissional.</p>
+
+                        <div class="profile-skills">
+                            <span class="skill-tag">HTML</span>
+                            <span class="skill-tag">CSS</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">React Native</span>
+                            <span class="skill-tag">Expo Snack</span>
+                            <span class="skill-tag">UI</span>
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">GitHub</span>
+                        </div>
+
+                        <div class="profile-extra">
+                            <strong>Destaque:</strong> desenvolvimento visual, montagem de telas, organização estética e refinamento da apresentação do projeto.
+                        </div>
+
+                        <div class="profile-socials">
+                            <a href="https://www.linkedin.com/in/jéssica-pereira-1a5128352?utm_source=share_via&utm_content=profile&utm_medium=member_ios" class="social-btn" aria-label="LinkedIn de Jessica Pereira" title="Adicionar o LinkedIn real de Jessica"><i class="fab fa-linkedin-in"></i><span>LinkedIn</span></a>
+                            <a href="https://github.com/jessicapr05jpr-rgb" class="social-btn" aria-label="GitHub de Jessica Pereira" title="Adicionar o GitHub real de Jessica"><i class="fab fa-github"></i><span>GitHub</span></a>
+                            <a href="mailto:jessica.pr.05.jpr@gmail.com" class="social-btn" aria-label="E-mail de Jessica Pereira" title="Adicionar o e-mail real de Jessica"><i class="fas fa-envelope"></i><span>E-mail</span></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="conhecimentos" class="section conhecimentos">
+            <div class="container">
+                <div class="section-header centered reveal">
+                    <h2 class="section-title">Conhecimentos técnicos</h2>
+                    <p class="section-subtitle">Seção inspirada em modelos profissionais de portfólio com barras de domínio, destacando as tecnologias já apresentadas no projeto.</p>
+                </div>
+
+                <div class="skills-panel reveal">
+                    <div class="skill-progress-item">
+                        <div class="skill-progress-header"><span>HTML</span><span>95%</span></div>
+                        <div class="progress-bar"><div class="progress-fill" data-width="95%"></div></div>
+                    </div>
+                    <div class="skill-progress-item">
+                        <div class="skill-progress-header"><span>CSS</span><span>92%</span></div>
+                        <div class="progress-bar"><div class="progress-fill" data-width="92%"></div></div>
+                    </div>
+                    <div class="skill-progress-item">
+                        <div class="skill-progress-header"><span>JavaScript</span><span>88%</span></div>
+                        <div class="progress-bar"><div class="progress-fill" data-width="88%"></div></div>
+                    </div>
+                    <div class="skill-progress-item">
+                        <div class="skill-progress-header"><span>React Native</span><span>86%</span></div>
+                        <div class="progress-bar"><div class="progress-fill" data-width="86%"></div></div>
+                    </div>
+                    <div class="skill-progress-item">
+                        <div class="skill-progress-header"><span>Expo</span><span>84%</span></div>
+                        <div class="progress-bar"><div class="progress-fill" data-width="84%"></div></div>
+                    </div>
+                    <div class="skill-progress-item">
+                        <div class="skill-progress-header"><span>PHP</span><span>78%</span></div>
+                        <div class="progress-bar"><div class="progress-fill" data-width="78%"></div></div>
+                    </div>
+                    <div class="skill-progress-item">
+                        <div class="skill-progress-header"><span>C#</span><span>76%</span></div>
+                        <div class="progress-bar"><div class="progress-fill" data-width="76%"></div></div>
+                    </div>
+                    <div class="skill-progress-item">
+                        <div class="skill-progress-header"><span>SQL</span><span>80%</span></div>
+                        <div class="progress-bar"><div class="progress-fill" data-width="80%"></div></div>
+                    </div>
+                    <div class="skill-progress-item">
+                        <div class="skill-progress-header"><span>Git</span><span>82%</span></div>
+                        <div class="progress-bar"><div class="progress-fill" data-width="82%"></div></div>
+                    </div>
+                    <div class="skill-progress-item">
+                        <div class="skill-progress-header"><span>GitHub</span><span>85%</span></div>
+                        <div class="progress-bar"><div class="progress-fill" data-width="85%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos" class="section projetos">
+            <div class="container">
+                <div class="section-header centered reveal">
+                    <h2 class="section-title">Projetos publicados</h2>
+                    <p class="section-subtitle">Projetos desenvolvidos e publicados no Expo Snack, organizados em uma apresentação limpa, objetiva e funcional.</p>
+                </div>
+
+                <div class="projetos-tabs reveal">
+                    <button class="tab-btn active" data-tab="all">Todos</button>
+                    <button class="tab-btn" data-tab="mobile">Mobile</button>
+                    <button class="tab-btn" data-tab="interface">Interface</button>
+                    <button class="tab-btn" data-tab="academico">Acadêmico</button>
+                </div>
+
+                <div class="projetos-grid">
+                    <article class="projeto-card reveal visible" data-categories="all,mobile,academico">
+        <div class="projeto-screenshot">
+            <img src="at1.jpeg" alt="Prévia do projeto">
+        </div>
+
+                        <div class="projeto-icon"><i class="fas fa-mobile-screen-button"></i></div>
+                        <h3>Pagina De Perfil</h3>
+                        <p>Projeto publicado no Expo Snack com proposta prática e estrutura voltada para atividade acadêmica e desenvolvimento mobile.</p>
+                        <div class="project-tags">
+                            <span>React Native</span>
+                            <span>Expo Snack</span>
+                            <span>Projeto acadêmico</span>
+                        </div>
+                        <a href="https://snack.expo.dev/@jessica03/trabalho-jessica" target="_blank" rel="noopener noreferrer" class="btn-primary btn-center"><i class="fas fa-arrow-up-right-from-square"></i> Abrir projeto</a>
+                    </article>
+
+                    <article class="projeto-card reveal visible" data-categories="all,mobile,interface">
+        <div class="projeto-screenshot">
+            <img src="at2.jpeg" alt="Prévia do projeto">
+        </div>
+
+                        <div class="projeto-icon"><i class="fas fa-cubes"></i></div>
+                        <h3>Card De RPG</h3>
+                        <p>Aplicação publicada com foco em interface, organização de componentes e construção visual em ambiente Expo.</p>
+                        <div class="project-tags">
+                            <span>React Native</span>
+                            <span>Componentes</span>
+                            <span>UI</span>
+                        </div>
+                        <a href="https://snack.expo.dev/@jessica03/7012bc" target="_blank" rel="noopener noreferrer" class="btn-primary btn-center"><i class="fas fa-arrow-up-right-from-square"></i> Abrir projeto</a>
+                    </article>
+
+                    <article class="projeto-card reveal visible" data-categories="all,mobile,academico">
+        <div class="projeto-screenshot">
+            <img src="at3.jpeg" alt="Prévia do projeto">
+        </div>
+
+                        <div class="projeto-icon"><i class="fas fa-laptop-file"></i></div>
+                        <h3>CineWorld</h3>
+                        <p>Projeto acadêmico publicado com proposta funcional, aplicação prática de conteúdo e apresentação organizada.</p>
+                        <div class="project-tags">
+                            <span>Expo Snack</span>
+                            <span>Atividade</span>
+                            <span>Responsivo</span>
+                        </div>
+                        <a href="https://snack.expo.dev/@m.martins/at4" target="_blank" rel="noopener noreferrer" class="btn-primary btn-center"><i class="fas fa-arrow-up-right-from-square"></i> Abrir projeto</a>
+                    </article>
+
+                    <article class="projeto-card reveal visible" data-categories="all,mobile,interface">
+        <div class="projeto-screenshot">
+            <img src="at4.jpeg" alt="Prévia do projeto">
+        </div>
+
+                        <div class="projeto-icon"><i class="fas fa-palette"></i></div>
+                        <h3>Alteração De Textos</h3>
+                        <p>Projeto com foco em construção visual e experiência de interface, destacando organização de tela e estética do aplicativo.</p>
+                        <div class="project-tags">
+                            <span>Design de interface</span>
+                            <span>React Native</span>
+                            <span>Layout</span>
+                        </div>
+                        <a href="https://snack.expo.dev/@jessica03/79c87e" target="_blank" rel="noopener noreferrer" class="btn-primary btn-center"><i class="fas fa-arrow-up-right-from-square"></i> Abrir projeto</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section contato">
+            <div class="container">
+                <div class="contact-box reveal">
+                    <h2 class="section-title">Contato profissional</h2>
+                    <p class="section-subtitle">Para apresentação, networking ou futuras oportunidades, os canais de contato podem ser adicionados diretamente nos botões de cada perfil.</p>
+                    <div class="contact-note">
+                        <i class="fas fa-circle-info"></i>
+                        <span>Os botões de LinkedIn, GitHub e e-mail já foram adicionados nos dois perfis e estão prontos para receber os links reais.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>© 2026 Portfólio de Murilo Martins & Jessica Pereira. Todos os direitos reservados.</p>
+            <a href="#inicio" class="footer-top-link"><i class="fas fa-arrow-up"></i> Voltar ao topo</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
